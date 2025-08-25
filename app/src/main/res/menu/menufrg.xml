@@ -1,0 +1,33 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/takeaway"
+        android:enabled="true"
+        android:icon="@drawable/ic_phone_black_24dp"
+        android:title="Takeaway"/>
+
+    <item
+        android:id="@+id/dinein"
+        android:enabled="true"
+        android:icon="@drawable/ic_phone_black_24dp"
+        android:title="Dine in"/>
+
+    <item
+        android:id="@+id/paynow"
+        android:enabled="true"
+        android:icon="@drawable/ic_phone_black_24dp"
+        android:title="PayNow"/>
+
+    <item
+        android:id="@+id/booking"
+        android:enabled="true"
+        android:icon="@drawable/ic_phone_black_24dp"
+        android:title="Booking"/>
+
+    <item
+        android:id="@+id/voucher"
+        android:enabled="true"
+        android:icon="@drawable/ic_phone_black_24dp"
+        android:title="Voucher"/>
+
+
+</menu>

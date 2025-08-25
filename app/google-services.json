@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "842830174401",
+    "project_id": "joopium4flutterlatest",
+    "storage_bucket": "joopium4flutterlatest.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:842830174401:android:887b0f5b713f0fabe91c40",
+        "android_client_info": {
+          "package_name": "com.codeleven.joomerchant"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCdX7hevpjZdYpGZTjYsDdroZwt2GiPUVQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

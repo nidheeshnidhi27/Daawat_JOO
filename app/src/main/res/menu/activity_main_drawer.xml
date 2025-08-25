@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/previousorder"
+            android:icon="@drawable/ic_restaurant_menu_black_24dp"
+            android:iconTint="@color/white"
+            android:title="All Orders" />
+
+        <item
+            android:id="@+id/bookinggg"
+            android:icon="@drawable/ic_assignment_black_24dp"
+            android:title="Bookings" />
+
+        <item
+            android:id="@+id/voucher"
+            android:icon="@drawable/ic_local_offer_black_24dp"
+            android:title="Vouchers" />
+
+        <item
+            android:id="@+id/endofreport"
+            android:icon="@drawable/ic_report_black_24dp"
+            android:title="Today's Report" />
+
+        <item
+            android:id="@+id/logout"
+            android:icon="@drawable/logout"
+            android:title="Logout" />
+
+    </group>
+
+
+
+
+
+</menu>
